@@ -8,17 +8,17 @@ Tailwind CSS: A utility-first CSS framework for styling.
 # How to Run on Local Server
 Backend
 1. Clone the Repository
-   git clone https://github.com/DBcoppr/rickymorty.git
+   git clone https://github.com/DBcoppr/rickymorty.git   
    cd rickymorty
-2. Install Dependencies
+2. Install Dependencies  
    npm install
-3. Run the Development Server
+3. Run the Development Server  
    npm run dev
 
 Frontend
-1. Go to Client folder
+1. Go to Client folder  
    cd client
-2. Install Dependencies
+2. Install Dependencies  
    npm install
-3. Run the Development Server
+3. Run the Development Server  
    npm start
