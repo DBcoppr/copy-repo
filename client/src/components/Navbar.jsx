@@ -1,20 +1,20 @@
 import React, { useState } from "react";
 import { NavLink } from "react-router-dom";
 import closeSign from "../assets/cross.svg";
+import SearchBar from "./SearchBar";
 
 function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
   return (
-    <nav className="block w-full px-6 py-3  text-white bg-white border shadow-md  border-white/80 bg-opacity-80 backdrop-blur-2xl backdrop-saturate-200">
-      <div className="flex flex-wrap items-center justify-between text-blue-gray-900 ">
+    <nav className="flex justify-center items-center w-full  px-6 py-3  text-white bg-white border shadow-md  border-white/80 bg-opacity-80 backdrop-blur-2xl backdrop-saturate-200">
+      <div className="flex flex-wrap items-center text-blue-gray-900 ">
         <a
           href="/"
-          className="mr-4 block cursor-pointer py-1.5 font-sans text-base font-semibold leading-relaxed tracking-normal text-inherit antialiased"
+          className="mr-4 block cursor-pointer py-1.5 font-sans text-base font-semibold leading-relaxed tracking-normal text-inherit antialiased  md:text-[25px]"
         >
           Ricky & Morty
         </a>
-
-        <button
+        {/* <button
           className="relative ml-auto h-6 max-h-[40px] w-6 max-w-[40px] select-none rounded-lg text-center align-middle font-sans text-xs font-medium uppercase text-inherit transition-all hover:bg-transparent focus:bg-transparent active:bg-transparent disabled:pointer-events-none disabled:opacity-50 disabled:shadow-none lg:hidden"
           type="button"
           onClick={() => setIsOpen(!isOpen)}
@@ -80,7 +80,7 @@ function Navbar() {
               </NavLink>
             </li>
           </ul>
-        </div>
+        </div> */}
       </div>
     </nav>
   );

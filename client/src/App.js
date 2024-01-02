@@ -13,9 +13,6 @@ function App() {
       </div>
       <Routes>
         <Route path="/" element={<Dashboard />} />
-
-        <Route path="/episode" element={<Episode />} />
-
         <Route path="/location" element={<Locations />} />
       </Routes>
     </Router>
