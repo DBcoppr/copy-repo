@@ -1,25 +1,21 @@
+import { Option, Select } from "@material-tailwind/react";
 import React from "react";
-import {
-  Select,
-  Option,
-  Menu,
-  MenuHandler,
-  MenuList,
-  MenuItem,
-  Button,
-} from "@material-tailwind/react";
 import useSearchParamState from "../SearchParam";
 
 function Filter({}) {
   const { setSearchParams, getSearchParams } = useSearchParamState();
   let status = getSearchParams("status");
   let gender = getSearchParams("gender");
+
   return (
     <div className="flex flex-col gap-6 ">
       <Select
         variant="standard"
         label="Select Status"
-        onChange={(item) => setSearchParams("status", item)}
+        onChange={(item) => {
+          setSearchParams("status", item);
+          setSearchParams("page", 1);
+        }}
         value={status}
       >
         <Option value="alive">Alive</Option>
@@ -29,7 +25,10 @@ function Filter({}) {
       <Select
         variant="standard"
         label="Select Gender"
-        onChange={(item) => setSearchParams("gender", item)}
+        onChange={(item) => {
+          setSearchParams("gender", item);
+          setSearchParams("page", 1);
+        }}
         value={gender}
       >
         <Option value="Female">Female </Option>

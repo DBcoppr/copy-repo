@@ -8,6 +8,7 @@ function SearchBar() {
   const [seacrhValue, setSearchValue] = useState(searchVal || "");
   function handleChange() {
     setSearchParams("query", seacrhValue);
+    setSearchParams("page", 1);
   }
 
   return (
