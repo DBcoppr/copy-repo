@@ -1,6 +1,5 @@
 import React, { useState } from "react";
 import { NavLink } from "react-router-dom";
-import SearchBar from "./SearchBar";
 import closeSign from "../assets/cross.svg";
 
 function Navbar() {
@@ -20,9 +19,9 @@ function Navbar() {
           type="button"
           onClick={() => setIsOpen(!isOpen)}
         >
-          <span className="absolute transform -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2">
+          <span className="absolute transform -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2 w-6 h-6">
             {isOpen ? (
-              <img src={closeSign} alt="close" />
+              <img src={closeSign} alt="close" className="w-full" />
             ) : (
               <svg
                 xmlns="http://www.w3.org/2000/svg"

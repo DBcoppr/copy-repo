@@ -16,7 +16,6 @@ function Dashboard() {
     page: "1",
   });
   const [fetchedData, setFetchedData] = useState({});
-  const [loading, setLoading] = useState(true);
   const [character, setCharacter] = useState({});
   const [open, setOpen] = useState(false);
   let { info, results } = fetchedData;
@@ -27,15 +26,12 @@ function Dashboard() {
   let api = `api/character/?page=${page}&query=${query}&status=${status}&gender=${gender}`;
 
   useEffect(() => {
-    setLoading(true);
     (async function () {
       try {
         const response = await axios.get(api);
         setFetchedData(response.data);
-        setLoading(false);
       } catch (error) {
-        console.error("Error fetching data:", error);
-        setLoading(false);
+        console.log(error.message);
       }
     })();
   }, [api]);
@@ -45,16 +41,12 @@ function Dashboard() {
       const response = await axios.get(`api/character/details/${id}`);
       setCharacter(response.data);
     } catch (error) {
-      console.log(error);
+      console.log(error.message);
     }
   };
 
-  if (loading) {
-    return <>Loading...</>;
-  }
-
   if (!results || results.length === 0) {
-    return <>No results found.</>;
+    return <div className="w-full pt-8 text-center">No results found.</div>;
   }
   return (
     <div className=" h-full p-4 flex justify-center items-center flex-col ">
