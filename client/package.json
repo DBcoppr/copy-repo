@@ -44,6 +44,6 @@
   "devDependencies": {
     "tailwindcss": "^3.4.0"
   },
-  "proxy": "http://localhost:3000"
+  "proxy": "http://localhost:3001"
 
 }
