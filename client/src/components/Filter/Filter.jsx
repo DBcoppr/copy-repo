@@ -7,6 +7,11 @@ function Filter({}) {
   let status = getSearchParams("status");
   let gender = getSearchParams("gender");
 
+  const clearParam = () => {
+    setSearchParams("status", "");
+    setSearchParams("gender", "");
+  };
+
   return (
     <div className="flex flex-col gap-6 ">
       <Select
@@ -36,6 +41,12 @@ function Filter({}) {
         <Option value="Genderless">Genderless</Option>
         <Option value="Unknown">Unknown</Option>
       </Select>
+      <button
+        class="rounded-lg text-sm p-2.5 bg-mildBlack text-white"
+        onClick={clearParam}
+      >
+        Clear Filter
+      </button>
     </div>
   );
 }
