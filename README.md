@@ -1,5 +1,5 @@
 # Objective
-The Ricky Morty App is a web application that displays information about characters from the Rick and Morty TV show. The main objectives include setting up a server using Node.js for backend functionality and utilizing React for the frontend.
+The Ricky Morty App is a web application that displays information about characters from the Rick and Morty TV show. The main objectives include setting up a server using Node.js for backend functionality and utilizing React for the frontend. Checkout the live project at https://rickymorty-nlcy.onrender.com/
 
 # Features
 Searching . Pagination . Filter . Error handling
